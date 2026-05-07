@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- Rounded square background (dark navy) -->
+    <path
+        android:pathData="M4,14 Q4,4 14,4 L42,4 Q52,4 52,14 L52,42 Q52,52 42,52 L14,52 Q4,52 4,42 Z"
+        android:fillColor="#1A1F2E" />
+
+    <!-- Wallet body (white) -->
+    <path
+        android:pathData="M13,21 Q13,18 16,18 L40,18 Q43,18 43,21 L43,38 Q43,41 40,41 L16,41 Q13,41 13,38 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Wallet top flap -->
+    <path
+        android:pathData="M16,18 L40,18 Q43,18 43,21 L43,25 L13,25 L13,21 Q13,18 16,18 Z"
+        android:fillColor="#E8ECF4" />
+
+    <!-- Card pocket (dark, bottom-right) -->
+    <path
+        android:pathData="M30,28 Q30,26 32,26 L41,26 Q43,26 43,28 L43,35 Q43,37 41,37 L32,37 Q30,37 30,35 Z"
+        android:fillColor="#1A1F2E" />
+
+    <!-- Gold dot on card -->
+    <path
+        android:pathData="M39,31.5 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"
+        android:fillColor="#FFD166" />
+
+</vector>
